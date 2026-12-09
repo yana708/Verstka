@@ -1,0 +1,46 @@
+@media (max-width:800px)
+{
+    .top-nav{
+        display: flex !important;
+    }
+    .logo{
+        background: url(../img/shapka.jpg);
+        background-size: cover;
+        border-radius: 10px;
+        height: 45px;
+        width: auto;
+        aspect-ratio: 2/1;
+        flex-grow:0;
+    }
+    .head{
+        letter-spacing: 1rem;
+    }
+    header{
+        display: none;
+    }
+    .line{
+        flex-direction: column-reverse;
+        border: 3px ridge darkorange;
+        border-radius: 10px;
+    }
+    .line ~.line{
+        display: flex;
+        flex-direction: column;
+    }
+    .text1,.text2{
+        margin-top: 10px;
+    }
+    footer{
+        flex-direction: column;
+    }
+    .icons{
+        width: 100vw;
+        margin-bottom: 10px;
+    }
+    .head{
+        letter-spacing: 1rem;
+    }
+    .footer-nav-item{
+        font-size: calc(0.5em + 1vw);
+    }
+}

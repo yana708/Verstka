@@ -1,0 +1,108 @@
+body{
+    background-color: lightblue;
+}
+@font-face {
+    font-family: 'siddhanta1';
+    src: url(../font/siddhanta1.ttf);
+}
+@font-face {
+    font-family:'MoscowSansRegular' ;
+    src: url(../font/MoscowSansRegular_0.otf);
+}
+.container{
+    display:flex;
+    flex-direction: column;
+    flex:1 0 auto;
+}
+header{
+    display:flex;
+    justify-content: space-around;
+}
+.logo{
+    background:url(../img/shapka.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    border: 3px ridge grey;
+    height: auto;
+    width: 20%;
+    aspect-ratio: 2/1;
+}
+.nav{
+    display: flex;
+    justify-content: right;
+    align-items:center;
+    font-size: calc(0.5em + 1vw);
+    color: black;
+    flex-grow: 1;
+}
+.nav-item{
+    box-sizing: border-box;
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 50px;
+    font-family:'MoscowSansRegular';
+}
+.nav-item:hover{
+    text-shadow:0 0 2px dimgray;
+}
+.bg-line{
+    background:url(../img/zagolovok.jpg) no-repeat;
+    background-size:cover;
+    width:100%;
+    height:auto;
+    aspect-ratio: 3/1;
+    margin: 25px 0;
+}
+.head{
+    font-family: 'siddhanta1';
+    text-align: center;
+    font-size: calc(1.5rem + 1vw);
+    letter-spacing: 2rem;
+    color: rgb(255, 255, 255);
+    text-shadow:2px 2px 1px darkorange;
+}
+.line{
+    display: flex;
+    margin: 25px auto;
+    width: 80vw;
+}
+.img1{
+    object-fit: scale-down;
+    flex: 1 1 50%;
+}
+.text1{
+    color: black;
+    font-size: calc(0.5em + 1vw);
+    flex:1 1 50%;
+}
+.img2{
+    object-fit: scale-down;
+    flex:1 1 50%;
+}
+.img2 img, .img1 img{
+    width:100%;
+    height:auto;
+}
+.text2{
+    font-size: calc(0.5em + 1vw);
+    flex:1 1 50%;
+}
+footer{
+    color: rgb(255, 253, 253);
+    display: flex;
+    width: 100%;
+    background-color:darkblue;
+}
+.footer-nav{
+    font-size:calc(0.2em + 1vw);
+    justify-content: space-around;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    display: flex;
+}
+.icons{
+display: flex;
+gap: 50px;
+justify-content: space-around;
+align-items: center;
+}
